@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# ── Environment / Secrets ──────────────────────────────────────────────────────
+# NEVER commit real credentials. Copy .env.example → .env.local and fill in.
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# ── Firebase ───────────────────────────────────────────────────────────────────
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebaserc          # contains project aliases (keep if no secrets, but safe to ignore)
+
+# ── Editor / IDE ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── OS ─────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & misc ────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Legacy / scratch ───────────────────────────────────────────────────────────
+yimaru_crm.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Database (legacy)
+yimaru_crm.db
