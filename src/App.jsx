@@ -17,6 +17,7 @@ import {
   nextCaseId, 
   migrateStudent, 
   STAGE_INDEX, 
+  STAGES,
   LOGO_MARK 
 } from './constants/crmConstants';
 import { FontStyles, Icon } from './components/Common';
@@ -170,8 +171,8 @@ export default function App() {
       }
     }
 
-    const currentStageName = STAGES.find(s => s.key === stuObj.stage)?.label || stuObj.stage;
-    const targetStageName = STAGES.find(s => s.key === targetStageKey)?.label || targetStageKey;
+    const currentStageName = (STAGES?.find(s => s.key === stuObj.stage)?.label) ?? stuObj.stage;
+    const targetStageName = (STAGES?.find(s => s.key === targetStageKey)?.label) ?? targetStageKey;
 
     let updated = {
       ...stuObj,
